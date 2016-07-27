@@ -12,3 +12,6 @@ Done:
 
 High priority:
  - NodeJS bindings
+
+Tips:
+   [Monitoring Netlink]

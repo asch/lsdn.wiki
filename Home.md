@@ -6,6 +6,7 @@ Work Items:
  - Automatic propagation of IP subnets, MAC adresses etc from boundary ports.
  - Adding new network devices (firewall, splitter, rule passthrought, ...)
  - Figure out the VXLANS, GREs, Geneves and how to nicely handle them
+ - Nice graphviz output of what has happened (maybe after folding is done?)
 
 Done:
  - Flower using libmnl in netmodel (Adam may already be working on it)

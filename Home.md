@@ -4,3 +4,4 @@ Tips:
  - [[Capturing Netlink]]
  - [[Using QEMU]]
  - How packets are received https://people.cs.clemson.edu/~westall/853/notes/devrecv.pdf
+ - TC + Metadata  = IFE http://people.netfilter.org/pablo/netdev0.1/papers/Distributing-Linux-Traffic-Control-Classifier-Action-Subsystem.pdf

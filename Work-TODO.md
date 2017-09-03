@@ -11,6 +11,15 @@ Same as above, but instantiated for each virt. Could be for example a SSL termin
 ## Test static vxlans with > 32 nodes and with multiple independent vxlans
 Make it work if it does not. > 32 limit comes from maximum limit on TC actions, multiple VXLANs come from restriction on uniqueness of (VNI, UDP, IP)
 
+Make sure the flower matching behavior is optimal (no linear matching). The
+action limit problem should be solvable by making sure the broadcast rule (the
+one needing lot of actions) is the last and then it can grow using 'continue'
+action into next classifiers (which will be always-true).
+
+The VNI problem would be IMHO (rka) best solved by having a single interface
+per VNI and just sending the routing information using tunnel metadata. I am not
+sure if this is possible.
+
 ## Add support for migration and updating the networks
 Dtto. There is not much code for the updating of the network at the moment and the network should be able to handle updating of the topology (migration being one of the most important cases). Add testcases for that.
 

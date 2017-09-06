@@ -8,7 +8,7 @@ Also provide the example scripts for DHCP in network namespace, internet gateway
 ## Per-virt services
 Same as above, but instantiated for each virt. Could be for example a SSL terminator or statefull firewall.
 
-## Test static vxlans with > 32 nodes and with multiple independent vxlans
+## Test static vxlans with > 32 nodes and with multiple independent vxlans (rka)
 Make it work if it does not. > 32 limit comes from maximum limit on TC actions, multiple VXLANs come from restriction on uniqueness of (VNI, UDP, IP)
 
 Make sure the flower matching behavior is optimal (no linear matching). The

@@ -20,7 +20,7 @@ The VNI problem would be IMHO (rka) best solved by having a single interface
 per VNI and just sending the routing information using tunnel metadata. I am not
 sure if this is possible.
 
-## Add support for migration and updating the networks
+## Add support for migration and updating the networks (rka)
 Dtto. There is not much code for the updating of the network at the moment and the network should be able to handle updating of the topology (migration being one of the most important cases). Add testcases for that.
 
 ## Add better error handling for the commit phase

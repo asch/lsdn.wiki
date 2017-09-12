@@ -1,4 +1,4 @@
-
+## Capturing Netlink
     ip link add type nlmon 
     ip link set nlmon0 up
 

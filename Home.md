@@ -7,8 +7,8 @@
 
 ## Useful stuff
 
- - [[TODO]]
- - [[Capturing Netlink]]
+ - [[Work TODO]]
+ - [[Debugging]]
  - [[Using QEMU]]
  - [How Packets Are Received](https://people.cs.clemson.edu/~westall/853/notes/devrecv.pdf)
  - [TC + Metadata = IFE](http://people.netfilter.org/pablo/netdev0.1/papers/Distributing-Linux-Traffic-Control-Classifier-Action-Subsystem.pdf)

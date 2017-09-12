@@ -66,3 +66,5 @@ How to use the commandline tools, TCL scripts etc. Manpages. Guide.
 ## Add commandline tool
 Build up the model from cmdline. Maybe we could use the TCL. Think how to solve persistance. Maybe add REPL for the TCL.
 
+## Add IPv6 support.
+

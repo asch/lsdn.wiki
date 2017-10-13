@@ -8,7 +8,7 @@ Also provide the example scripts for DHCP in network namespace, internet gateway
 ## Per-virt services (avy)
 Same as above, but instantiated for each virt. Could be for example a SSL terminator or statefull firewall.
 
-## Test static vxlans with > 32 nodes and with multiple independent vxlans (rka)
+## Test static vxlans with > 32 nodes and with multiple independent vxlans (rka) (done)
 Make it work if it does not. > 32 limit comes from maximum limit on TC actions, multiple VXLANs come from restriction on uniqueness of (VNI, UDP, IP)
 
 Make sure the flower matching behavior is optimal (no linear matching). The
@@ -25,6 +25,11 @@ Dtto. There is not much code for the updating of the network at the moment and t
 
 ## Add better error handling for the commit phase
 Currently the error codes are a mess. We may not be able to recover from errors at this point, but at least report them properly.
+
+## Write a simple visualization tool
+Take all the interfaces, read the flower rules, mirred actions, chains etc and graph it (graphviz or something similar). The goal is to help us see why packets do not get from point A to point B. 
+
+Printing the action statistics might also help us see if packets are actually going through.
 
 ## Valgrind the lsdn and add frees
 

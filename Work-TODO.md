@@ -43,7 +43,7 @@ Prioritization based on traffic type is probably better done on customers side.
 ## Firewall
 Add support for adding simple rules for each virt. Provide automatic mac spoofing and IP spoofing protection.
 
-## Make the C interface completely
+## Make the C interface complete
 Currently some functions are defined and not implemented. Sometimes we have setters, but not getters. For example there is no way to enumerate the virts, physes etc. We have `lsdn_phys_set_ip` but not `lsdn_phys_get_ip`.
 
 ## Make the TCL interface complete

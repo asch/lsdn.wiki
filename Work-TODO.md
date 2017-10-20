@@ -20,7 +20,7 @@ The VNI problem would be IMHO (rka) best solved by having a single interface
 per VNI and just sending the routing information using tunnel metadata. I am not
 sure if this is possible.
 
-## Add support for migration and updating the networks (rka)
+## Add support for migration and updating the networks (rka) (partially done)
 Dtto. There is not much code for the updating of the network at the moment and the network should be able to handle updating of the topology (migration being one of the most important cases). Add testcases for that.
 
 ## Add better error handling for the commit phase
@@ -31,7 +31,7 @@ Take all the interfaces, read the flower rules, mirred actions, chains etc and g
 
 Printing the action statistics might also help us see if packets are actually going through.
 
-## Valgrind the lsdn and add frees
+## Valgrind the lsdn and add frees (rka)
 
 ## QoS [low prio]
 Shaping on the virt interface. Prioritization of the customers (their networks). Investigate.

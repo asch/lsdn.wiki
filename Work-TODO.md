@@ -20,6 +20,14 @@ The VNI problem would be IMHO (rka) best solved by having a single interface
 per VNI and just sending the routing information using tunnel metadata. I am not
 sure if this is possible.
 
+## Add cmdline migration support
+This needs to define how we will parse the existing state. Ideas so far:
+ - just dump our internal netmodel and how it is stored into tc
+ - store information in cookies/handles that will help us map netmodel to tc, 
+   will probably need to uses hashes
+ - dump a new configuration file that will map to the TC the same way the
+   current one does, or store the mapping in the config file
+
 ## Add support for migration and updating the networks (rka) (partially done)
 Dtto. There is not much code for the updating of the network at the moment and the network should be able to handle updating of the topology (migration being one of the most important cases). Add testcases for that.
 

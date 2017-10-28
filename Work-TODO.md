@@ -20,6 +20,10 @@ The VNI problem would be IMHO (rka) best solved by having a single interface
 per VNI and just sending the routing information using tunnel metadata. I am not
 sure if this is possible.
 
+## Cleanup the code replication in nl.c
+
+There is a lot of copypasta, mostly in the send phase.
+
 ## Add cmdline migration support
 This needs to define how we will parse the existing state. Ideas so far:
  - just dump our internal netmodel and how it is stored into tc

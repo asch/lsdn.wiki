@@ -1,3 +1,7 @@
+## Add QoS support (from spec)
+
+## Add stateless TC firewall (from spec)
+
 ## Improve support for services provided by orchestrator (avy)
 For example DHCP (there is already an example how to do it manually), internet access gw, load balancer or firewall. Think of a better support for this use case. We do not need to know how to create those services, just provide better integration.
 

@@ -32,7 +32,7 @@ This needs to define how we will parse the existing state. Ideas so far:
  - dump a new configuration file that will map to the TC the same way the
    current one does, or store the mapping in the config file
 
-## Add support for migration and updating the networks (rka) (partially done)
+## Add support for migration and updating the networks (rka) (done)
 Dtto. There is not much code for the updating of the network at the moment and the network should be able to handle updating of the topology (migration being one of the most important cases). Add testcases for that.
 
 ## Add better error handling for the commit phase
@@ -43,7 +43,7 @@ Take all the interfaces, read the flower rules, mirred actions, chains etc and g
 
 Printing the action statistics might also help us see if packets are actually going through.
 
-## Valgrind the lsdn and add frees (rka)
+## Valgrind the lsdn and add frees (rka) (done)
 
 ## QoS [low prio]
 Shaping on the virt interface. Prioritization of the customers (their networks). Investigate.

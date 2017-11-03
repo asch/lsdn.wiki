@@ -1,5 +1,10 @@
 ## Add stateless TC firewall (from spec)
+Add support for adding simple rules for each virt. Provide automatic mac spoofing and IP spoofing protection.
 
+## QoS (from spec)
+Shaping on the virt interface. Prioritization of the customers (their networks). Investigate.
+
+Prioritization based on traffic type is probably better done on customers side.
 ## Improve support for services provided by orchestrator (avy)
 For example DHCP (there is already an example how to do it manually), internet access gw, load balancer or firewall. Think of a better support for this use case. We do not need to know how to create those services, just provide better integration.
 
@@ -47,15 +52,7 @@ Printing the action statistics might also help us see if packets are actually go
 
 ## Valgrind the lsdn and add frees (rka) (done)
 
-## QoS (from spec)
-Shaping on the virt interface. Prioritization of the customers (their networks). Investigate.
-
-Prioritization based on traffic type is probably better done on customers side.
-
 ## Docker support ?
-
-## Firewall
-Add support for adding simple rules for each virt. Provide automatic mac spoofing and IP spoofing protection.
 
 ## Make the C interface complete
 Currently some functions are defined and not implemented. Sometimes we have setters, but not getters. For example there is no way to enumerate the virts, physes etc. We have `lsdn_phys_set_ip` but not `lsdn_phys_get_ip`.

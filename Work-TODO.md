@@ -1,5 +1,3 @@
-## Add QoS support (from spec)
-
 ## Add stateless TC firewall (from spec)
 
 ## Improve support for services provided by orchestrator (avy)
@@ -49,7 +47,7 @@ Printing the action statistics might also help us see if packets are actually go
 
 ## Valgrind the lsdn and add frees (rka) (done)
 
-## QoS [low prio]
+## QoS (from spec)
 Shaping on the virt interface. Prioritization of the customers (their networks). Investigate.
 
 Prioritization based on traffic type is probably better done on customers side.

@@ -42,6 +42,9 @@ This needs to define how we will parse the existing state. Ideas so far:
 ## Add support for migration and updating the networks (rka) (done)
 Dtto. There is not much code for the updating of the network at the moment and the network should be able to handle updating of the topology (migration being one of the most important cases). Add testcases for that.
 
+## Write make install, add pkgconfig
+Make sure we can compile against the library and headers.
+
 ## Add better error handling for the commit phase
 Currently the error codes are a mess. We may not be able to recover from errors at this point, but at least report them properly.
 

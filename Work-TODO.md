@@ -27,7 +27,7 @@ The VNI problem would be IMHO (rka) best solved by having a single interface
 per VNI and just sending the routing information using tunnel metadata. I am not
 sure if this is possible.
 
-## Cleanup the code replication in nl.c
+## Cleanup the code replication in nl.c (avy)
 
 There is a lot of copypasta, mostly in the send phase.
 

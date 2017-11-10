@@ -1,4 +1,4 @@
-## Add stateless TC firewall (from spec)
+## Add stateless TC firewall (from spec) (rka)
 Add support for adding simple rules for each virt. Provide automatic mac spoofing and IP spoofing protection.
 
 ## QoS (from spec)

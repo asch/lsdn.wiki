@@ -9,13 +9,13 @@ orchestrator, not us.
 
 Prioritization based on traffic type is probably better done on customers side.
 
-## Add support for computing MTU
+## Add support for computing MTU (avy)
 The customer must use lower MTU when using VLAN/VxLAN. Allow:
 1) Queriying virts recommanded MTU (computed from the phys iface MTU - overhead). Handle IPv6 VXLAN correctly!
 
-## Add IPv6 support.
+## Add IPv6 support. (avy)
 
-## Support -settings on network creation in lsctl
+## Support -settings on network creation in lsctl (avy)
 
 ## Improve support for services provided by orchestrator (avy)
 For example DHCP (there is already an example how to do it manually), internet access gw, load balancer or firewall. Think of a better support for this use case. We do not need to know how to create those services, just provide better integration.

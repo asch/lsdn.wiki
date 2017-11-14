@@ -45,6 +45,8 @@ Dtto. There is not much code for the updating of the network at the moment and t
 ## Write make install, add pkgconfig
 Make sure we can compile against the library and headers.
 
+Install target already added, pkgconfig not.
+
 ## Add better error handling for the commit phase
 Currently the error codes are a mess. We may not be able to recover from errors at this point, but at least report them properly.
 

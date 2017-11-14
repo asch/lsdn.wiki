@@ -2,9 +2,21 @@
 Add support for adding simple rules for each virt. Provide automatic mac spoofing and IP spoofing protection.
 
 ## QoS (from spec)
-Shaping on the virt interface. Prioritization of the customers (their networks). Investigate.
+Shaping on the virt interface.
+
+Prioritization of the customers (their networks) will be handled by the
+orchestrator, not us.
 
 Prioritization based on traffic type is probably better done on customers side.
+
+## Add support for computing MTU
+The customer must use lower MTU when using VLAN/VxLAN. Allow:
+1) Queriying virts recommanded MTU (computed from the phys iface MTU - overhead). Handle IPv6 VXLAN correctly!
+
+## Add IPv6 support.
+
+## Support -settings on network creation in lsctl
+
 ## Improve support for services provided by orchestrator (avy)
 For example DHCP (there is already an example how to do it manually), internet access gw, load balancer or firewall. Think of a better support for this use case. We do not need to know how to create those services, just provide better integration.
 
@@ -87,5 +99,4 @@ How to use the commandline tools, TCL scripts etc. Manpages. Guide.
 ## Add commandline tool
 Build up the model from cmdline. Maybe we could use the TCL. Think how to solve persistance. Maybe add REPL for the TCL.
 
-## Add IPv6 support.
 

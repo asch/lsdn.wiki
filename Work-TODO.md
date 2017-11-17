@@ -74,6 +74,10 @@ Printing the action statistics might also help us see if packets are actually go
 ## Make the C interface complete
 Currently some functions are defined and not implemented. Sometimes we have setters, but not getters. For example there is no way to enumerate the virts, physes etc. We have `lsdn_phys_set_ip` but not `lsdn_phys_get_ip`.
 
+## Check that all LSDNE_NOMEM are guarded
+All LSDNE_NOMEM and return NULL on the user-API level should invoke the abort
+callback.
+
 ## Make the TCL interface complete
 Ensure the TCL has all accessors.
 

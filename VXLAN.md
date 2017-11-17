@@ -2,7 +2,7 @@ The Linux VXLAN interface can do very different things depending on how it is us
 ,  and presence of tunnel metadata.
 
 Receive side:
- - VXLAN services the unique combination of (local port, ipv6/4, vni). There are also a bit special rules for ipv6 link local.
+ - VXLAN services the unique combination of (local port, ipv6/4, vni, flags). There are also a bit special rules for ipv6 link local.
  - It just unwraps the packets and optionally maintains FDB (depends on `VXLAN_F_LEARN` flag, see `vxlan_snoop`)
 
 Send side:

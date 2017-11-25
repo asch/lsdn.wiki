@@ -13,9 +13,9 @@ Prioritization based on traffic type is probably better done on customers side.
 The customer must use lower MTU when using VLAN/VxLAN. Allow:
 1) Queriying virts recommanded MTU (computed from the phys iface MTU - overhead). Handle IPv6 VXLAN correctly!
 
-## Add IPv6 support. (avy)
+## Add IPv6 support. (avy) (done)
 
-## Support -settings on network creation in lsctl (avy)
+## Support -settings on network creation in lsctl (avy) (done)
 
 ## Improve support for services provided by orchestrator (avy)
 For example DHCP (there is already an example how to do it manually), internet access gw, load balancer or firewall. Think of a better support for this use case. We do not need to know how to create those services, just provide better integration.
@@ -74,7 +74,7 @@ Printing the action statistics might also help us see if packets are actually go
 ## Make the C interface complete
 Currently some functions are defined and not implemented. Sometimes we have setters, but not getters. For example there is no way to enumerate the virts, physes etc. We have `lsdn_phys_set_ip` but not `lsdn_phys_get_ip`.
 
-## Check that all LSDNE_NOMEM are guarded
+## Check that all LSDNE_NOMEM are guarded (avy)
 All LSDNE_NOMEM and return NULL on the user-API level should invoke the abort
 callback.
 

@@ -11,7 +11,7 @@ orchestrator, not us.
 
 Prioritization based on traffic type is probably better done on customers side.
 
-## Add support for computing MTU (avy)
+## Add support for computing MTU (avy + rka) (done)
 The customer must use lower MTU when using VLAN/VxLAN. Allow:
 1) Queriying virts recommanded MTU (computed from the phys iface MTU - overhead). Handle IPv6 VXLAN correctly!
 

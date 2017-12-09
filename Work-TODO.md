@@ -86,7 +86,7 @@ Ensure the TCL has all accessors.
 ## Cleanup unused code
 Do this at later stage of the project. There are things that are not used at all.
 
-## Dump the model to JSON and TCL
+## Dump the model to JSON and TCL (avy)
 TCL for making the configurations, JSON for reading by other tools.
 
 ## Streamline the TCL use case [low-prio]

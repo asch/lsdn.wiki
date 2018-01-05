@@ -3,7 +3,7 @@
 ## Add stateless TC firewall (from spec) (rka)
 Add support for adding simple rules for each virt. Provide automatic mac spoofing and IP spoofing protection.
 
-## QoS (from spec)
+## QoS (from spec) (rka) (?done?)
 Shaping on the virt interface.
 
 Prioritization of the customers (their networks) will be handled by the
